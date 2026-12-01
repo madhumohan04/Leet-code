@@ -42,6 +42,7 @@
 | [0046-permutations](https://github.com/madhumohan04/Leet-code/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/madhumohan04/Leet-code/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/madhumohan04/Leet-code/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/madhumohan04/Leet-code/tree/master/0257-binary-tree-paths) |
 ## Sorting
 |  |
 | ------- |
@@ -106,6 +107,7 @@
 | [0205-isomorphic-strings](https://github.com/madhumohan04/Leet-code/tree/master/0205-isomorphic-strings) |
 | [0241-different-ways-to-add-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/madhumohan04/Leet-code/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/madhumohan04/Leet-code/tree/master/0257-binary-tree-paths) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 ## Divide and Conquer
 |  |
@@ -257,4 +259,16 @@
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0241-different-ways-to-add-parentheses) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/madhumohan04/Leet-code/tree/master/0257-binary-tree-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/madhumohan04/Leet-code/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/madhumohan04/Leet-code/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
