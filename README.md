@@ -80,6 +80,7 @@
 | [0013-roman-to-integer](https://github.com/madhumohan04/Leet-code/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/madhumohan04/Leet-code/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/madhumohan04/Leet-code/tree/master/0049-group-anagrams) |
+| [0205-isomorphic-strings](https://github.com/madhumohan04/Leet-code/tree/master/0205-isomorphic-strings) |
 | [1122-relative-sort-array](https://github.com/madhumohan04/Leet-code/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/madhumohan04/Leet-code/tree/master/1207-unique-number-of-occurrences) |
 ## String
@@ -99,6 +100,7 @@
 | [0168-excel-sheet-column-title](https://github.com/madhumohan04/Leet-code/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/madhumohan04/Leet-code/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/madhumohan04/Leet-code/tree/master/0179-largest-number) |
+| [0205-isomorphic-strings](https://github.com/madhumohan04/Leet-code/tree/master/0205-isomorphic-strings) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 ## Divide and Conquer
 |  |
