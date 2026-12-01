@@ -35,6 +35,7 @@
 | [1184-distance-between-bus-stops](https://github.com/madhumohan04/Leet-code/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/madhumohan04/Leet-code/tree/master/1207-unique-number-of-occurrences) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/madhumohan04/Leet-code/tree/master/1232-check-if-it-is-a-straight-line) |
+| [1598-crawler-log-folder](https://github.com/madhumohan04/Leet-code/tree/master/1598-crawler-log-folder) |
 ## Backtracking
 |  |
 | ------- |
@@ -112,6 +113,7 @@
 | [0290-word-pattern](https://github.com/madhumohan04/Leet-code/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/madhumohan04/Leet-code/tree/master/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
+| [1598-crawler-log-folder](https://github.com/madhumohan04/Leet-code/tree/master/1598-crawler-log-folder) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -232,6 +234,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
+| [1598-crawler-log-folder](https://github.com/madhumohan04/Leet-code/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
 |  |
 | ------- |
