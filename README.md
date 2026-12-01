@@ -164,6 +164,7 @@
 | [0061-rotate-list](https://github.com/madhumohan04/Leet-code/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/madhumohan04/Leet-code/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/madhumohan04/Leet-code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/madhumohan04/Leet-code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/madhumohan04/Leet-code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/madhumohan04/Leet-code/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/madhumohan04/Leet-code/tree/master/0151-reverse-words-in-a-string) |
@@ -335,6 +336,7 @@
 | [0024-swap-nodes-in-pairs](https://github.com/madhumohan04/Leet-code/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/madhumohan04/Leet-code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/madhumohan04/Leet-code/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/madhumohan04/Leet-code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 ## Tournament Sort
 |  |
 | ------- |
