@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/madhumohan04/Leet-code/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/madhumohan04/Leet-code/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/madhumohan04/Leet-code/tree/master/0036-valid-sudoku) |
 | [0046-permutations](https://github.com/madhumohan04/Leet-code/tree/master/0046-permutations) |
@@ -50,5 +51,6 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/madhumohan04/Leet-code/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/madhumohan04/Leet-code/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
