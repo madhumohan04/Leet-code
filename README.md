@@ -27,6 +27,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/madhumohan04/Leet-code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/madhumohan04/Leet-code/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/madhumohan04/Leet-code/tree/master/0179-largest-number) |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -42,6 +43,7 @@
 | [0075-sort-colors](https://github.com/madhumohan04/Leet-code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/madhumohan04/Leet-code/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/madhumohan04/Leet-code/tree/master/0179-largest-number) |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
 ## Math
 |  |
 | ------- |
@@ -71,6 +73,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/madhumohan04/Leet-code/tree/master/0053-maximum-subarray) |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -116,4 +119,24 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/madhumohan04/Leet-code/tree/master/0179-largest-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
