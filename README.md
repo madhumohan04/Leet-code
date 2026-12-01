@@ -83,6 +83,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/madhumohan04/Leet-code/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/madhumohan04/Leet-code/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/madhumohan04/Leet-code/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/madhumohan04/Leet-code/tree/master/0179-largest-number) |
 ## Divide and Conquer
@@ -189,4 +190,12 @@
 |  |
 | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/madhumohan04/Leet-code/tree/master/1232-check-if-it-is-a-straight-line) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
