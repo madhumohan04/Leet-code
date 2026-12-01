@@ -33,6 +33,7 @@
 | [1089-duplicate-zeros](https://github.com/madhumohan04/Leet-code/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/madhumohan04/Leet-code/tree/master/1122-relative-sort-array) |
 | [1184-distance-between-bus-stops](https://github.com/madhumohan04/Leet-code/tree/master/1184-distance-between-bus-stops) |
+| [1207-unique-number-of-occurrences](https://github.com/madhumohan04/Leet-code/tree/master/1207-unique-number-of-occurrences) |
 ## Backtracking
 |  |
 | ------- |
@@ -72,6 +73,7 @@
 | [0036-valid-sudoku](https://github.com/madhumohan04/Leet-code/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/madhumohan04/Leet-code/tree/master/0049-group-anagrams) |
 | [1122-relative-sort-array](https://github.com/madhumohan04/Leet-code/tree/master/1122-relative-sort-array) |
+| [1207-unique-number-of-occurrences](https://github.com/madhumohan04/Leet-code/tree/master/1207-unique-number-of-occurrences) |
 ## String
 |  |
 | ------- |
