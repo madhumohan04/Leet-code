@@ -93,6 +93,7 @@
 | [0067-add-binary](https://github.com/madhumohan04/Leet-code/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/madhumohan04/Leet-code/tree/master/0072-edit-distance) |
 | [0179-largest-number](https://github.com/madhumohan04/Leet-code/tree/master/0179-largest-number) |
+| [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -106,6 +107,7 @@
 | [0053-maximum-subarray](https://github.com/madhumohan04/Leet-code/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/madhumohan04/Leet-code/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/madhumohan04/Leet-code/tree/master/0072-edit-distance) |
+| [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -152,6 +154,7 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/madhumohan04/Leet-code/tree/master/0179-largest-number) |
+| [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -206,11 +209,13 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0020-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0022-generate-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 ## String Matching
 |  |
 | ------- |
