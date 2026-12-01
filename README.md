@@ -34,6 +34,7 @@
 | [1122-relative-sort-array](https://github.com/madhumohan04/Leet-code/tree/master/1122-relative-sort-array) |
 | [1184-distance-between-bus-stops](https://github.com/madhumohan04/Leet-code/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/madhumohan04/Leet-code/tree/master/1207-unique-number-of-occurrences) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/madhumohan04/Leet-code/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Backtracking
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 | [0048-rotate-image](https://github.com/madhumohan04/Leet-code/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/madhumohan04/Leet-code/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/madhumohan04/Leet-code/tree/master/0204-count-primes) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/madhumohan04/Leet-code/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Matrix
 |  |
 | ------- |
@@ -180,4 +182,8 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0215-kth-largest-element-in-an-array) |
+## Geometry
+|  |
+| ------- |
+| [1232-check-if-it-is-a-straight-line](https://github.com/madhumohan04/Leet-code/tree/master/1232-check-if-it-is-a-straight-line) |
 <!---LeetCode Topics End-->
