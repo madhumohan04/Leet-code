@@ -62,6 +62,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/madhumohan04/Leet-code/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/madhumohan04/Leet-code/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/madhumohan04/Leet-code/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/madhumohan04/Leet-code/tree/master/0048-rotate-image) |
@@ -282,6 +283,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/madhumohan04/Leet-code/tree/master/0002-add-two-numbers) |
 | [0241-different-ways-to-add-parentheses](https://github.com/madhumohan04/Leet-code/tree/master/0241-different-ways-to-add-parentheses) |
 ## Memoization
 |  |
@@ -315,4 +317,8 @@
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/madhumohan04/Leet-code/tree/master/1071-greatest-common-divisor-of-strings) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/madhumohan04/Leet-code/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
