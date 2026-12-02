@@ -33,6 +33,7 @@
 | [0318-maximum-product-of-word-lengths](https://github.com/madhumohan04/Leet-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0321-create-maximum-number](https://github.com/madhumohan04/Leet-code/tree/master/0321-create-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/madhumohan04/Leet-code/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/madhumohan04/Leet-code/tree/master/0503-next-greater-element-ii) |
 | [0705-design-hashset](https://github.com/madhumohan04/Leet-code/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madhumohan04/Leet-code/tree/master/0706-design-hashmap) |
 | [0817-linked-list-components](https://github.com/madhumohan04/Leet-code/tree/master/0817-linked-list-components) |
@@ -304,6 +305,7 @@
 | [0394-decode-string](https://github.com/madhumohan04/Leet-code/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/madhumohan04/Leet-code/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/madhumohan04/Leet-code/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/madhumohan04/Leet-code/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 | [1598-crawler-log-folder](https://github.com/madhumohan04/Leet-code/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
@@ -380,6 +382,7 @@
 | [0316-remove-duplicate-letters](https://github.com/madhumohan04/Leet-code/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/madhumohan04/Leet-code/tree/master/0321-create-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/madhumohan04/Leet-code/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/madhumohan04/Leet-code/tree/master/0503-next-greater-element-ii) |
 ## Euclidean Algorithm
 |  |
 | ------- |
