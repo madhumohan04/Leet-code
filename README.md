@@ -294,6 +294,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/madhumohan04/Leet-code/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/madhumohan04/Leet-code/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/madhumohan04/Leet-code/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/madhumohan04/Leet-code/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/madhumohan04/Leet-code/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/madhumohan04/Leet-code/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/madhumohan04/Leet-code/tree/master/0321-create-maximum-number) |
@@ -425,6 +426,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/madhumohan04/Leet-code/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/madhumohan04/Leet-code/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/madhumohan04/Leet-code/tree/master/0232-implement-queue-using-stacks) |
 | [0705-design-hashset](https://github.com/madhumohan04/Leet-code/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madhumohan04/Leet-code/tree/master/0706-design-hashmap) |
 ## Hash Function
@@ -436,4 +438,5 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/madhumohan04/Leet-code/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/madhumohan04/Leet-code/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
