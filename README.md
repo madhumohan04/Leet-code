@@ -32,6 +32,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/madhumohan04/Leet-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0318-maximum-product-of-word-lengths](https://github.com/madhumohan04/Leet-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0321-create-maximum-number](https://github.com/madhumohan04/Leet-code/tree/master/0321-create-maximum-number) |
+| [0496-next-greater-element-i](https://github.com/madhumohan04/Leet-code/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/madhumohan04/Leet-code/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madhumohan04/Leet-code/tree/master/0706-design-hashmap) |
 | [0817-linked-list-components](https://github.com/madhumohan04/Leet-code/tree/master/0817-linked-list-components) |
@@ -104,6 +105,7 @@
 | [0205-isomorphic-strings](https://github.com/madhumohan04/Leet-code/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/madhumohan04/Leet-code/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/madhumohan04/Leet-code/tree/master/0290-word-pattern) |
+| [0496-next-greater-element-i](https://github.com/madhumohan04/Leet-code/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/madhumohan04/Leet-code/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madhumohan04/Leet-code/tree/master/0706-design-hashmap) |
 | [0817-linked-list-components](https://github.com/madhumohan04/Leet-code/tree/master/0817-linked-list-components) |
@@ -301,6 +303,7 @@
 | [0388-longest-absolute-file-path](https://github.com/madhumohan04/Leet-code/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/madhumohan04/Leet-code/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/madhumohan04/Leet-code/tree/master/0445-add-two-numbers-ii) |
+| [0496-next-greater-element-i](https://github.com/madhumohan04/Leet-code/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 | [1598-crawler-log-folder](https://github.com/madhumohan04/Leet-code/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
@@ -376,6 +379,7 @@
 | [0042-trapping-rain-water](https://github.com/madhumohan04/Leet-code/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/madhumohan04/Leet-code/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/madhumohan04/Leet-code/tree/master/0321-create-maximum-number) |
+| [0496-next-greater-element-i](https://github.com/madhumohan04/Leet-code/tree/master/0496-next-greater-element-i) |
 ## Euclidean Algorithm
 |  |
 | ------- |
