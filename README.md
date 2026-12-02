@@ -139,6 +139,7 @@
 | [0318-maximum-product-of-word-lengths](https://github.com/madhumohan04/Leet-code/tree/master/0318-maximum-product-of-word-lengths) |
 | [0344-reverse-string](https://github.com/madhumohan04/Leet-code/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/madhumohan04/Leet-code/tree/master/0345-reverse-vowels-of-a-string) |
+| [0388-longest-absolute-file-path](https://github.com/madhumohan04/Leet-code/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/madhumohan04/Leet-code/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/madhumohan04/Leet-code/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -294,6 +295,7 @@
 | [0234-palindrome-linked-list](https://github.com/madhumohan04/Leet-code/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/madhumohan04/Leet-code/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/madhumohan04/Leet-code/tree/master/0321-create-maximum-number) |
+| [0388-longest-absolute-file-path](https://github.com/madhumohan04/Leet-code/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/madhumohan04/Leet-code/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/madhumohan04/Leet-code/tree/master/0445-add-two-numbers-ii) |
 | [0678-valid-parenthesis-string](https://github.com/madhumohan04/Leet-code/tree/master/0678-valid-parenthesis-string) |
@@ -351,6 +353,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/madhumohan04/Leet-code/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/madhumohan04/Leet-code/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/madhumohan04/Leet-code/tree/master/0257-binary-tree-paths) |
+| [0388-longest-absolute-file-path](https://github.com/madhumohan04/Leet-code/tree/master/0388-longest-absolute-file-path) |
 ## Binary Tree
 |  |
 | ------- |
